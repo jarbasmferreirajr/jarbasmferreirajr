@@ -31,7 +31,7 @@ Exercícios e projetos menores ficam organizados por tecnologia: [java](https://
 
 - Estudando para a certificação AWS Certified Solutions Architect Associate (SAA-C03)
 - Publicando meus projetos e exercícios aqui, organizados por tecnologia
-- Em conclusão do curso de Análise e Desenvolvimento de Sistemas no IFSC e cursando Engenharia de Software na Uniasselvi
+- Em conclusão do curso de Análise e Desenvolvimento de Sistemas no IFSC
 
 ## Formação
 
