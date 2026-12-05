@@ -38,6 +38,7 @@ Exercícios e projetos menores ficam organizados por tecnologia: [java](https://
 - Especialização em Desenvolvimento Web (IFSULDEMINAS)
 - Especialização em Desenvolvimento Ágil de Software (UFPR)
 - Tecnólogo em Análise e Desenvolvimento de Sistemas (UNIFATECIE)
+- Tecnólogo em Análise e Desenvolvimento de Sistemas (IFSC), em andamento
 - Licenciatura em Música (UFPI)
 - Técnico em Informática (IFNMG)
 - Técnico em Desenvolvimento de Sistemas (IFSULDEMINAS)
