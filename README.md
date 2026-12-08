@@ -24,7 +24,7 @@ Exercícios e projetos menores ficam organizados por tecnologia: [java](https://
 ## Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,aws,docker,linux,windows,git,githubactions,postgres,py,c,js,html,css" alt="Java, Spring, AWS, Docker, Windows, Linux, Git, GitHub Actions, PostgreSQL, Python, C, HTML, CSS, JavaScript e Node.js"/>
+  <img src="https://skillicons.dev/icons?i=java,spring,aws,docker,windows,linux,git,githubactions,postgres,py,c,html,css,js,nodejs" alt="Java, Spring, AWS, Docker, Windows, Linux, Git, GitHub Actions, PostgreSQL, Python, C, HTML, CSS, JavaScript e Node.js"/>
 </p>
 
 ## Agora
