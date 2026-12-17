@@ -19,7 +19,7 @@ Também sou músico formado em Licenciatura em Música, e meu objetivo de longo 
 | [Estúdio Distorção](https://jarbasmferreirajr.github.io/estudio-distorcao/)     | Site institucional de uma escola de música fictícia, com loja e formulários (IFSULDEMINAS)  | HTML, CSS, Bootstrap, JavaScript                 |
 | [anotepad-playwright](https://github.com/jarbasmferreirajr/anotepad-playwright) | Teste end-to-end automatizado com evidência em print (UFPR)                                 | Node.js, Playwright                              |
 
-Exercícios e projetos menores ficam organizados por tecnologia: [java](https://github.com/jarbasmferreirajr/java), [python](https://github.com/jarbasmferreirajr/python), [c](https://github.com/jarbasmferreirajr/c) e [html-css-javascript](https://github.com/jarbasmferreirajr/html-css-javascript).
+Exercícios e projetos menores ficam organizados por tecnologia: [java](https://github.com/jarbasmferreirajr/java), [python](https://github.com/jarbasmferreirajr/python), [c](https://github.com/jarbasmferreirajr/c), [html-css-javascript](https://github.com/jarbasmferreirajr/html-css-javascript) e [sql](https://github.com/jarbasmferreirajr/sql).
 
 ## Tecnologias
 
